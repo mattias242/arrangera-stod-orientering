@@ -1,140 +1,75 @@
 # Arrangera orientering
 
-Klubbens eget stöd för att arrangera orienteringstävlingar: checklistor per funktionärsroll före, under och efter tävlingen, beredskapsöversikt, meddelanden på tävlingsdagen, händelselogg, rapporter och AAR. Öppen källkod under MPL 2.0.
+Stöd för orienteringsklubbar som arrangerar tävlingar. Varje funktionär ser sina uppgifter före, under och efter tävlingen. Tävlingsledaren ser hur långt förberedelserna har kommit, skickar meddelanden på tävlingsdagen och får rapporterna nästan färdigskrivna efteråt.
 
-Appen är föreningarnas eget verktyg. Den är inte Svenska Orienteringsförbundets och utger sig inte för att vara det. Uppgifterna hänvisar till förbundets gällande dokument via källregistret.
+Öppen källkod under [MPL 2.0](LICENSE). Appen är klubbarnas eget verktyg. Den är inte Svenska Orienteringsförbundets och utger sig inte för att vara det.
 
-## Förhållande till ramverket
+**Status:** utkast inför första piloten, Stenungsunds OK:s tävling i april 2027.
 
-Repot bygger på det sportneutrala ramverket [arrangera-stod-foreningar](https://github.com/mattias242/arrangera-stod-foreningar), som ligger som `upstream`:
+## Vad appen gör
 
-```sh
-git remote add upstream https://github.com/mattias242/arrangera-stod-foreningar.git   # en gång
-git fetch upstream && git merge upstream/main                                         # hämta ramverkets nyheter
-```
+- **Checklistor per roll:** tävlingsledare, banläggare, bankontrollant, sekretariat, start, mål och tidtagning, resultat och speaker, arena, parkering, servering, sjukvård, markägarkontakt, miljö och vilt samt växling vid stafett. Varje uppgift har ett förfallodatum räknat från tävlingsdagen.
+- **Rätt roller för rätt tävling:** närtävling, distriktstävling eller nationell tävling, sprint, medel, lång, stafett eller natt, skog eller stad samt antal startande. Bankontrollanten föreslås till exempel inte vid närtävling, och växlingsansvarig finns bara vid stafett.
+- **Klubbens system:** arrangören väljer kartprogram (OCAD, OpenOrienteering Mapper), banläggningsprogram (Condes, Purple Pen, OCAD) och tävlingsadministration (MeOS, OLA). Uppgifterna följer valet.
+- **Beredskap:** totalt, per fas och per roll. Visar det som är försenat och det som förfaller inom 14 dagar.
+- **Tävlingsdagen:** meddelanden till alla eller till en roll, brådskande meddelanden, Ja/Nej-frågor (till exempel "Är alla löpare i mål?") och snabbknappar för saknad kontroll och skadad löpare.
+- **Efteråt:** händelselogg, utkast till tävlingsledarrapport och tack till markägare, samt AAR (lärdomar) från funktionärerna.
+- **Källor:** varje uppgift visar sin källa. Förbundets dokument hänvisas via ett källregister med den gällande utgåvan. Det som inte är regelkrav märks som klubbens förslag.
 
-- **Orienteringsspecifikt** stannar här: `packs/orientering/`, kopplingar till MeOS, OCAD och Eventor samt klubbanpassningar.
-- **Generella förbättringar** (core/, store/, ui/, worker/) görs helst i ramverket och hämtas hit. Görs de här först förs de tillbaka till ramverket i små commits.
-
-## Pilot
-
-Stenungsunds OK:s tävling i april 2027 är första piloten, med papper och app parallellt. Se [docs/PILOT-ORIENTERING-2027.md](docs/PILOT-ORIENTERING-2027.md).
-
-## Arbetssätt
-
-Samma som i ramverket: små steg, Gherkin på svenska, TDD med `node:test` och `npm test` grönt före varje commit. Se [AGENTS.md](AGENTS.md).
-
----
-
-*Nedan följer ramverkets beskrivning.*
-
-# Arrangera – stöd för föreningens arrangemang
-
-Ett generiskt, sportneutralt skal för ideella föreningar som arrangerar tävlingar, prov, utställningar och andra evenemang med många funktionärer. Varje förening eller idrott blir ett **paket** (konfiguration och innehåll) ovanpå skalet.
-
-Skalet hjälper med det som brukar brista:
-
-- **Vem gör vad och när** före, under och efter arrangemanget (checklistor per roll med förfallodatum).
-- **Överblick**: beredskap totalt, per fas och per roll, försenat och det som förfaller inom 14 dagar.
-- **Kommunikation under dagen**: meddelanden till alla eller till en roll, brådskande-markering och Ja/Nej-frågor som låses när alla svarat.
-- **Efterarbetet**: händelselogg, rapporter som Markdown och AAR (lärdomar) från funktionärerna.
-
-Underlaget och idéerna bakom finns i [docs/GENERISKT-SKAL.md](docs/GENERISKT-SKAL.md).
-
-## Designprinciper
-
-Utgå från funktionären, inte från systemen. Låg digital vana: stora tryckytor, få steg, **inga konton**. Allt går att skriva ut, papperet följer med som reserv. Varje uppgift visar sin källa, och det som inte är regelkrav märks som förslag. Appen utger sig aldrig för att vara ett förbunds.
-
-**Pilot:** https://arrangera-klubbrum.mattias-wahlberg.workers.dev/ (Cloudflare, för test).
-
-## Tre sätt att få en app för din förening
-
-1. **Utan kod:** skriv ett paket för din idrott i YAML (`packs/<id>/pack.yaml`): roller, checklistor, villkor och rapportmallar. Se [CONTRIBUTING.md](CONTRIBUTING.md).
-2. **I Lovable:** importera startpaketet (`npm run lovable` ger en zip med kärnan inbyggd, första importen är gratis) och bygg vidare i korta steg. Lovable Cloud räcker som databas; eget Supabase är ett tillval. Se [docs/LOVABLE.md](docs/LOVABLE.md).
-3. **Själv med en AI-agent** (Claude Code, Codex m.fl.): [docs/BYGG-SJALV.md](docs/BYGG-SJALV.md) och [AGENTS.md](AGENTS.md).
-
-Driften är fri: Cloudflare, Supabase, ett vanligt webbhotell med PHP (t.ex. HostUp) eller egen server med Docker. Se [docs/DRIFT.md](docs/DRIFT.md).
+Gjord för låg digital vana: inga konton, stora knappar, få steg. Allt går att skriva ut, och papperet följer med som reserv.
 
 ## Kom igång
 
 Kräver Node 22.5 eller senare.
 
 ```sh
-npm install           # YAML-tolken för paketen
-npm test              # alla tester + kontroll att varje Gherkin-scenario har ett test
-npm run dev           # http://localhost:8787 med klubbrum-API och lokal SQLite-databas
-npm run packs         # översätt packs/*/pack.yaml till pack.js efter ändringar
-npm run kallor        # kontrollera källregistret och skriv kallor/index.json
-npm run kallor:oversyn   # uppgifter som byggts mot en äldre utgåva av förbundets regler
-npm run build:cloudflare   # bygg in appen i Cloudflare-workern
-npm start             # Node-servern för drift (PORT, DB_FILE)
+npm install      # en gång
+npm test         # alla tester och kontroll att varje scenario har ett test
+npm run dev      # http://localhost:8787
 ```
 
-Öppna sidan, tryck **Skapa klubbrum** och dela inbjudningslänken med funktionärerna. Den som har länken är med; nyckeln sparas lokalt och tas bort ur adressfältet.
+Öppna sidan, tryck **Skapa klubbrum**, skapa tävlingen och dela inbjudningslänken med funktionärerna. Den som har länken är med.
 
-## Struktur
+Appen kan köras på Cloudflare, Supabase, ett vanligt webbhotell med PHP eller en egen server med Docker. Se [docs/DRIFT.md](docs/DRIFT.md).
 
-```
-core/        Sportneutral logik utan DOM: villkor, förfallodatum, rollförslag, checklistor, beredskap,
-             meddelanden och Ja/Nej-svar, AAR, föreningsval, mallmotor för rapporter, paketvalidering,
-             tema (core/theme.js)
-store/       Datalager: lokalt först, synk via transport (eget klubbrum-API eller Supabase)
-worker/      Klubbrum-API för Cloudflare Worker + D1 (samma kod körs av Node-servern)
-server/      Node-server (även Docker-imagen) och PHP-variant för webbhotell
-supabase/    SQL för Supabase/Postgres
-ui/          Gränssnitt i ren HTML/CSS/JS, inga ramverk; ui/config.js väljer lagring, tema och utbytbara delar
-packs/       Ett paket per förening/idrott som YAML: orientering (utkast), allman (föreningsevenemang)
-kallor/      Källregistret: alla RF:s specialförbund, var deras regler finns och vilken version som gäller (docs/KALLREGISTER.md)
-types/       TypeScript-typer för den som bygger i React/Lovable
-features/    Gherkin på svenska för skalet; paketens egna regler i packs/<paket>/features/
-test/        node:test, ett test per scenario med samma namn
-docs/        Underlag, driftguide, Lovable-guide, bygga själv, tema (docs/TEMA.md), källregistret
-lovable/     Startpaketet för Lovable (React + Vite); kärnan kopieras in av npm run lovable
+## Anpassa för din klubb
+
+Orienteringspaketet är data, inte kod. Det ligger i [packs/orientering/pack.yaml](packs/orientering/pack.yaml) och är skrivet på svenska:
+
+```yaml
+uppgifter:
+  mal:
+    - { fas: före, dagar: -7, text: Testa stämplingsutrustning och utläsning, källa: anv }
 ```
 
-## Paket
+Ändra eller lägg till uppgifter och kör `npm run packs`. Lägg nya uppgifter sist i listan och ta aldrig bort någon. Skriv `utgången: true` i stället. Se [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Ett paket är data: roller med villkor, uppgifter per roll (fas, dagar relativt arrangemangsdagen, villkor, `regelkrav` och `källa`), parametrar som visas i "Nytt arrangemang", händelsetyper, snabbmeddelanden, rapportmallar i Markdown och ordval. Se [packs/orientering/pack.yaml](packs/orientering/pack.yaml) och avsnitt 6 i underlaget.
+## Integrationer
 
-Källor hänvisar helst till **källregistret** (`källa: soft/anvisningar-ol`), så att uppgiften alltid pekar på förbundets gällande utgåva och det syns när en ny kommer. Registret innehåller inga dokument, bara hänvisningar med version, och kan användas av alla som bygger egna appar. Se [docs/KALLREGISTER.md](docs/KALLREGISTER.md).
+Eventor, MeOS, OCAD och klubbens medlemssystem (till exempel WeUnite och Idrottsarenan) används som vanligt vid sidan av appen. I dag påminner appen bara om stegen, som att importera anmälningar från Eventor till MeOS. Riktiga kopplingar byggs först efter piloten. De byggs då bara via öppna API:er med klubbens egen nyckel, och inga anrop eller ingen skrapning sker utan medgivande.
 
-Uppgifternas id är `<roll>-<plats i listan>`. Lägg nya uppgifter sist och ta aldrig bort någon; skriv `utgången: true` i stället.
+## Pilot
 
-| Paket | Status |
-|---|---|
-| `orientering` | Utkast. Alla uppgifter är förslag tills de verifierats mot SOFT:s anvisningar. Pilot: Stenungsunds OK, april 2027. |
-| `allman` | Allmänt föreningsevenemang (marknad, fest, turnering). Visar att skalet inte är bundet till idrott. |
+Stenungsunds OK, april 2027. Papper och app körs parallellt, och papperet är facit. Se [docs/PILOT-ORIENTERING-2027.md](docs/PILOT-ORIENTERING-2027.md).
 
-Hundpaketen från Utställningskollen (`skk-arrange`) är inte flyttade hit ännu.
+## Förhållande till ramverket
 
-## Klubbrum-API och datamodell
+Appen bygger på det sportneutrala ramverket [arrangera-stod-foreningar](https://github.com/mattias242/arrangera-stod-foreningar). Där finns hela beskrivningen av skalet, datamodellen och API:t.
 
-```
-GET    /api/sync?since=<cursor>   ändringar sedan cursor (sidor om 500)
-PUT    /api/doc   { path, data }  spara dokument
-DELETE /api/doc?path=<path>       ta bort dokument
+```sh
+git remote add upstream https://github.com/mattias242/arrangera-stod-foreningar.git   # en gång
+git fetch upstream && git merge upstream/main                                         # hämta ramverkets nyheter
 ```
 
-Hela API:t är beskrivet i OpenAPI 3.1: [docs/openapi.yaml](docs/openapi.yaml). Servern lämnar ut den på `/api/openapi.yaml`, så den kan öppnas i [Swagger Editor](https://editor.swagger.io/?url=https://arrangera-klubbrum.mattias-wahlberg.workers.dev/api/openapi.yaml) eller läsas in i Postman, Lovable och andra verktyg.
-
-Rummet anges med headern `X-Room-Key`. Servern lagrar bara SHA-256 av nyckeln, rummen är åtskilda och bara kända sökvägar accepteras (`validPath` i `core/core.js`). Supabase-varianten har samma modell via funktionerna `arr_put`, `arr_del` och `arr_sync`.
-
-```
-events/{eventId}                           { name, pack, kind, org, orgType, date, place, params, skipRoles, addRoles, created }
-events/{eventId}/checks/{taskId}           { done, na, by, role, at, note }
-events/{eventId}/people/{personKey}        { name, roles, at }
-events/{eventId}/msgs/{id}                 { to, text, urgent, ask, closed, fromName, fromRole, fromKey, at }
-events/{eventId}/answers/{msgId-personKey} { msg, key, name, answer, at }
-events/{eventId}/log/{id}                  { kind, text, byName, byRole, at }
-events/{eventId}/aar/{personKey}           { name, role, rating, expected, happened, good, improve, at }
-```
-
-Varje arrangemang har eget `pack`, så ett klubbrum kan ha arrangemang från flera paket.
+- **Orienteringsspecifikt** stannar här: paketet, kopplingar till MeOS, OCAD och Eventor samt klubbanpassningar.
+- **Generella förbättringar** (`core/`, `store/`, `ui/`, `worker/`) görs helst i ramverket och hämtas hit. Görs de här först förs de tillbaka i små commits.
 
 ## Arbetssätt och bidrag
 
-Små steg, Gherkin (BDD), TDD med `node:test` och trunk based med många små commits. Se [AGENTS.md](AGENTS.md). Vill du bygga en app för din idrott eller bidra tillbaka, läs [CONTRIBUTING.md](CONTRIBUTING.md).
+Små steg, scenarier i Gherkin på svenska, TDD med `node:test` och trunk based med många små commits. `npm test` ska vara grönt före varje commit. Se [AGENTS.md](AGENTS.md) och [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Bidrag från andra orienteringsklubbar är välkomna: checklistor, erfarenheter från egna tävlingar och rättelser mot förbundets anvisningar.
 
 ## Licens
 
-[MPL 2.0](LICENSE). Bygg gärna egna paket i egna filer; förbättringar av skalets filer delas tillbaka.
+[MPL 2.0](LICENSE). Bygg gärna egna anpassningar i egna filer. Förbättringar av de befintliga filerna delas tillbaka.
