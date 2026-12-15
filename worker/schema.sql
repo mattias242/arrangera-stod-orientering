@@ -12,3 +12,8 @@ CREATE TABLE IF NOT EXISTS docs (
   PRIMARY KEY (room, path)
 );
 CREATE INDEX IF NOT EXISTS docs_room_seq ON docs (room, seq);
+-- Administratör per rum: SHA-256 av adminnyckeln. Krävs för att ändra klubbinfo (sökvägen club).
+CREATE TABLE IF NOT EXISTS admins (
+  room TEXT PRIMARY KEY,
+  admin TEXT NOT NULL
+);

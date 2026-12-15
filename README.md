@@ -31,6 +31,8 @@ npm run dev      # http://localhost:8787
 
 Öppna sidan, tryck **Skapa klubbrum**, skapa tävlingen och dela inbjudningslänken med funktionärerna. Den som har länken är med.
 
+Den som skapar klubbrummet blir klubbens administratör och får en egen **adminlänk** under Klubbrum. Bara med den går det att ändra klubbinfo (klubbens namn, hemort, kontakt och standardval som OCAD och MeOS). Alla andra ser klubbinfo men kan inte ändra den.
+
 Appen kan köras på Cloudflare, Supabase, ett vanligt webbhotell med PHP eller en egen server med Docker. Se [docs/DRIFT.md](docs/DRIFT.md).
 
 ## Anpassa för din klubb

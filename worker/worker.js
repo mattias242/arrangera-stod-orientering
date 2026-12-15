@@ -3,12 +3,15 @@
 //   GET    /api/sync?since=<cursor>   ändringar i rummet sedan cursor
 //   PUT    /api/doc  { path, data }   spara ett dokument
 //   DELETE /api/doc?path=<path>       ta bort ett dokument
+//   GET    /api/admin                 { claimed, admin } för rummet och ev. X-Admin-Key
+//   POST   /api/admin                 gör anspråk på administratörsrollen med X-Admin-Key (först till kvarn)
 //   GET    /api/openapi.yaml          API-dokumentationen (OpenAPI 3.1), ingen nyckel behövs
 //
 // Rummet anges med headern X-Room-Key (nyckeln från inbjudningslänken).
+// Klubbinfo (sökvägen club) kräver dessutom X-Admin-Key (nyckeln från adminlänken).
 // Allt annat serveras som statiska filer från ASSETS_BASE (GitHub vid fast commit).
 
-import { validPath } from "../core/core.js";
+import { validPath, needsAdmin } from "../core/core.js";
 
 const KEY_RE = /^[A-Za-z0-9_-]{22,128}$/;
 const MAX_BYTES = 64 * 1024;
@@ -54,6 +57,21 @@ async function api(request, env, url) {
   if (!KEY_RE.test(key)) return json({ error: "Saknar giltig klubbrumsnyckel" }, 401);
   const room = await roomId(key);
   const db = env.DB;
+  const adminKey = request.headers.get("x-admin-key") || "";
+  const adminHash = KEY_RE.test(adminKey) ? await roomId(adminKey) : null;
+  const stored = async () => (await db.prepare("SELECT admin FROM admins WHERE room = ?1").bind(room).first()) || null;
+  const isAdmin = async () => { const s = await stored(); return !!(s && adminHash && s.admin === adminHash); };
+
+  if (url.pathname === "/api/admin" && request.method === "GET") {
+    const s = await stored();
+    return json({ claimed: !!s, admin: !!(s && adminHash && s.admin === adminHash) });
+  }
+
+  if (url.pathname === "/api/admin" && request.method === "POST") {
+    if (!adminHash) return json({ error: "Saknar giltig adminnyckel" }, 400);
+    await db.prepare("INSERT INTO admins (room, admin) VALUES (?1, ?2) ON CONFLICT(room) DO NOTHING").bind(room, adminHash).run();
+    return (await isAdmin()) ? json({ ok: true, admin: true }) : json({ error: "Klubbrummet har redan en administratör" }, 403);
+  }
 
   if (url.pathname === "/api/sync" && request.method === "GET") {
     const since = Math.max(0, parseInt(url.searchParams.get("since") || "0", 10) || 0);
@@ -72,6 +90,7 @@ async function api(request, env, url) {
     try { body = JSON.parse(text); } catch { return json({ error: "Ogiltig JSON" }, 400); }
     if (!body || !validPath(body.path)) return json({ error: "Ogiltig sökväg" }, 400);
     if (!body.data || typeof body.data !== "object" || Array.isArray(body.data)) return json({ error: "data måste vara ett objekt" }, 400);
+    if (needsAdmin(body.path) && !(await isAdmin())) return json({ error: "Kräver adminlänken" }, 403);
     const out = await db.batch(nextSeqStmts(db, room, body.path, JSON.stringify(body.data), 0));
     return json({ ok: true, seq: out[2].results[0].seq });
   }
@@ -79,6 +98,7 @@ async function api(request, env, url) {
   if (url.pathname === "/api/doc" && request.method === "DELETE") {
     const path = url.searchParams.get("path");
     if (!validPath(path)) return json({ error: "Ogiltig sökväg" }, 400);
+    if (needsAdmin(path) && !(await isAdmin())) return json({ error: "Kräver adminlänken" }, 403);
     const out = await db.batch(nextSeqStmts(db, room, path, null, 1));
     return json({ ok: true, seq: out[2].results[0].seq });
   }

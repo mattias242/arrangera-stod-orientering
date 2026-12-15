@@ -174,3 +174,10 @@ details summary { min-height: 44px; display: flex; align-items: center; cursor: 
 .phase-tabs .btn[aria-selected=true] { background: var(--brand); color: var(--on-brand); border-color: var(--brand); }
 .phase-tabs .count { font-size: 13px; font-weight: 700; opacity: .8; }
 @media print { .phase-tabs { display: none; } }
+
+/* Klubbinfo som läsvy och adminlänken */
+dl.facts { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0 0 16px; }
+dl.facts dt { color: var(--muted); }
+dl.facts dd { margin: 0; }
+details.admin { margin-top: 12px; }
+details.admin > * + * { margin-top: 8px; }

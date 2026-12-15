@@ -68,8 +68,13 @@ export function createStore({ backend = memoryBackend(), transport = null, key =
     if (!transport) return { ok: false, reason: "lokalt" };
     try {
       for (const [path, p] of Object.entries(state.pending)) {
-        if (p.op === "del") await transport.del(path);
-        else if (path in state.docs) await transport.put(path, state.docs[path]);
+        try {
+          if (p.op === "del") await transport.del(path);
+          else if (path in state.docs) await transport.put(path, state.docs[path]);
+        } catch (e) {
+          // Nekad (t.ex. klubbinfo utan adminlänk): släpp ändringen så att den inte blockerar resten.
+          if (!(e && (e.status === 403 || e.status === 400))) throw e;
+        }
         delete state.pending[path];
         persist();
       }
@@ -105,13 +110,15 @@ export function createStore({ backend = memoryBackend(), transport = null, key =
 
 // ---------- Klubbrumsnyckel ----------
 
-/** Läs ?k= ur adressen. cleanUrl är adressen utan nyckeln (för history.replaceState). */
+/** Läs ?k= (klubbrum) och ?a= (adminnyckel) ur adressen. cleanUrl är adressen utan nycklarna (för history.replaceState). */
 export function keyFromUrl(href) {
   const u = new URL(href);
   const key = u.searchParams.get("k");
-  if (!key) return { key: null, cleanUrl: href };
+  const admin = u.searchParams.get("a");
+  if (!key && !admin) return { key: null, admin: null, cleanUrl: href };
   u.searchParams.delete("k");
-  return { key, cleanUrl: u.toString() };
+  u.searchParams.delete("a");
+  return { key, admin, cleanUrl: u.toString() };
 }
 
 export function inviteLink(href, key) {
@@ -119,6 +126,13 @@ export function inviteLink(href, key) {
   u.hash = "";
   u.search = "";
   u.searchParams.set("k", key);
+  return u.toString();
+}
+
+/** Länk för klubbens administratör: klubbrumsnyckeln plus adminnyckeln. */
+export function adminLink(href, key, admin) {
+  const u = new URL(inviteLink(href, key));
+  u.searchParams.set("a", admin);
   return u.toString();
 }
 
