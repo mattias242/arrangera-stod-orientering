@@ -282,6 +282,25 @@ export default {
       "name": "Växlingsansvarig",
       "desc": "Växlingsfållan och kontroll av lagens växlingar.",
       "kind": "stafett"
+    },
+    {
+      "id": "kart",
+      "name": "Kartansvarig",
+      "desc": "Kartframställning, kartutsnitt och leverans till banläggaren."
+    },
+    {
+      "id": "ta",
+      "name": "Tävlingsadministration",
+      "desc": "Eventor, tävlingsprogrammet (MeOS/OLA), lottning, SI-enheter, datorer och nätverk."
+    },
+    {
+      "id": "kom",
+      "name": "Marknad, kommunikation och media",
+      "desc": "Marknadsföring, partners, kommun, allmänhet och media.",
+      "when": {
+        "param": "level",
+        "not": "nar"
+      }
     }
   ],
   "tasks": {
@@ -394,6 +413,156 @@ export default {
         "srcName": "SOFT: TL-utbildning, planering av tävlingen",
         "srcRef": "soft/tl-planering",
         "srcVersion": "odaterad",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -330,
+        "text": "Gå igenom regelverket och distriktets anvisningar, sätt mål, ambitionsnivå och grov budget",
+        "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
+        "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-tl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -330,
+        "text": "Gör en grov tidsplan med datum för alla punkter i checklistorna",
+        "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
+        "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-tl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -300,
+        "text": "Utse huvudfunktionärer: banläggare, kartansvarig, markansvarig, arena, kommunikation, IT, kassör och logistik",
+        "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
+        "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-tl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -300,
+        "text": "Sök kommunalt bidrag för karta och genomförande (kommunen planerar långt i förväg)",
+        "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
+        "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-tl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -240,
+        "text": "Kontrollera mobiltäckningen vid arenan så att 1177 och 112 kan nås",
+        "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
+        "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-tl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -120,
+        "text": "Gör en riskanalys med säkerhetsrutiner för arena, tävlingsområde och trafik",
+        "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
+        "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-tl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -90,
+        "text": "Fastställ klasser, avgifter och stoppdatum och meddela tävlingsadministrationen",
+        "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
+        "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-tl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -90,
+        "text": "Ta fram terrängbeskrivningen tillsammans med banläggare och bankontrollant",
+        "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
+        "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-tl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -60,
+        "text": "Ta fram handlingsplan för dåligt väder",
+        "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
+        "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-tl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -30,
+        "text": "Utse ansvarig för att ladda upp karta och banor i Livelox",
+        "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
+        "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-tl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -14,
+        "text": "Planera prisutdelning och skaffa priser",
+        "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
+        "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-tl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -14,
+        "text": "Stäm av med alla funktionsansvariga: organisation, utbildning, tidplaner och risker",
+        "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
+        "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-tl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "u",
+        "days": 0,
+        "text": "Samråd med tävlingskontrollanten innan tävlingen avbryts eller ställs in",
+        "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
+        "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-tl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "u",
+        "days": 0,
+        "text": "Publicera beslut om regelärenden och protester i Eventor och via speakern",
+        "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
+        "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-tl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "e",
+        "days": 10,
+        "text": "Signera tävlingsrapporten i Eventor senast 10 dagar efter tävlingen",
+        "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
+        "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-tl",
+        "srcVersion": "2024-02-28",
         "assumption": true
       }
     ],
@@ -510,6 +679,71 @@ export default {
         "srcRef": "soft/banlaggar-pm",
         "srcVersion": "odaterad",
         "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -300,
+        "text": "Fastställ kartutsnitt och kartskalor och boka utskrifts- eller tryckmetod",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för banläggare/bankontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-bl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -180,
+        "text": "Ta fram banstråk och typbanor, med frizoner för vilt och utan mötande banstråk",
+        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -120,
+        "text": "Gör klart samtliga banor i banläggningsprogrammet och lämna banfilen till bankontrollanten",
+        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -90,
+        "text": "Häng ut kontrollmarkeringar och justera banor och kontrollbeskrivningar (vid vårtävling redan på hösten, före snön)",
+        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -60,
+        "text": "Lämna startplatser, klass per bana och snitselväg till start",
+        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -45,
+        "text": "Lämna antal SI-enheter, kodsiffror och radiokontroller till tävlingsadministrationen",
+        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -30,
+        "text": "Markera förbudsområden i terrängen och på kartan",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för banläggare/bankontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-bl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -7,
+        "text": "Provlöp banorna under så tävlingslika förhållanden som möjligt",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för banläggare/bankontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-bl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
       }
     ],
     "bk": [
@@ -552,6 +786,26 @@ export default {
         "srcRef": "soft/bankontrollant-pm",
         "srcVersion": "odaterad",
         "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -120,
+        "text": "Kontrollera och godkänn terrängbeskrivningen innan inbjudan publiceras",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för banläggare/bankontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-bl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "u",
+        "days": 0,
+        "text": "Kontrollera att alla kontrollmarkeringar står rätt före första start",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för banläggare/bankontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-bl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
       }
     ],
     "tk": [
@@ -579,6 +833,36 @@ export default {
         "ph": "e",
         "days": 7,
         "text": "Skriv tävlingskontrollantens rapport",
+        "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
+        "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-tl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -90,
+        "text": "Granska och godkänn inbjudan innan den publiceras",
+        "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
+        "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-tl",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -7,
+        "text": "Granska och godkänn tävlings-PM och startlistor innan de publiceras",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för tävlingsadministratör (2024-02-28)",
+        "srcRef": "soft/checklista-ta",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "e",
+        "days": 10,
+        "text": "Granska och signera tävlingsrapporten i Eventor",
         "src": "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx",
         "srcName": "SOFT: Checklista för tävlingsledare/tävlingskontrollant (2024-02-28)",
         "srcRef": "soft/checklista-tl",
@@ -658,6 +942,34 @@ export default {
         "srcRef": "soft/anvisningar-ol",
         "srcVersion": "2025",
         "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -90,
+        "text": "Besök startplatserna och gå snitselvägen till start",
+        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -45,
+        "text": "Beställ enheter för töm, check och start",
+        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -21,
+        "text": "Beställ plastfickor till kartorna",
+        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -4,
+        "text": "Plocka kartor och skriv ut uppföljningskartor",
+        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "assumption": true
       }
     ],
     "mal": [
@@ -701,7 +1013,8 @@ export default {
         "if": {
           "param": "tavlingsadmin",
           "is": "meos"
-        }
+        },
+        "retired": true
       },
       {
         "ph": "f",
@@ -713,7 +1026,8 @@ export default {
         "if": {
           "param": "tavlingsadmin",
           "is": "ola"
-        }
+        },
+        "retired": true
       }
     ],
     "res": [
@@ -933,6 +1247,223 @@ export default {
         "srcName": "SOFT: Anvisningar OL-tävlingar (2025)",
         "srcRef": "soft/anvisningar-ol",
         "srcVersion": "2025",
+        "assumption": true
+      }
+    ],
+    "kart": [
+      {
+        "ph": "f",
+        "days": -365,
+        "text": "Ta fram första version av kartan över tävlingsområdet",
+        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -300,
+        "text": "Hämta kommunens primärkarta som underlag för sprintkartan",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för banläggare/bankontrollant (2024-02-28)",
+        "srcRef": "soft/checklista-bl",
+        "srcVersion": "2024-02-28",
+        "assumption": true,
+        "kind": "sprint"
+      },
+      {
+        "ph": "f",
+        "days": -180,
+        "text": "Leverera färdig karta till banläggaren",
+        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "assumption": true
+      }
+    ],
+    "ta": [
+      {
+        "ph": "f",
+        "days": -150,
+        "text": "Registrera tävlingens uppgifter i Eventor: klasser, avgifter, arena och funktionärer",
+        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -45,
+        "text": "Sammanställ behovet av SI-enheter och boka dem",
+        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -30,
+        "text": "Planera startdjup, lottning, efteranmälda och klasser per bana med banläggaren",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för tävlingsadministratör (2024-02-28)",
+        "srcRef": "soft/checklista-ta",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -30,
+        "text": "Slå på livebevakning och liveresultat i Eventor",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för tävlingsadministratör (2024-02-28)",
+        "srcRef": "soft/checklista-ta",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -14,
+        "text": "Lägg upp tävlingen i MeOS: importera anmälningar från Eventor och banor från banläggningsprogrammet",
+        "src": "https://www.melin.nu/meos/",
+        "srcName": "MeOS",
+        "assumption": true,
+        "if": {
+          "param": "tavlingsadmin",
+          "is": "meos"
+        }
+      },
+      {
+        "ph": "f",
+        "days": -14,
+        "text": "Lägg upp tävlingen i OLA: importera anmälningar från Eventor och banor från banläggningsprogrammet",
+        "src": "https://eventor.orientering.se/Documents/Guide_Eventor_-_Lagga_till_och_administrera_en_tavling.pdf",
+        "srcName": "Eventor: lägga till och administrera en tävling",
+        "assumption": true,
+        "if": {
+          "param": "tavlingsadmin",
+          "is": "ola"
+        }
+      },
+      {
+        "ph": "f",
+        "days": -14,
+        "text": "Testkör tävlingen i tävlingsprogrammet med testbrickor",
+        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -14,
+        "text": "Säkerställ backup av tävlingsdatabasen och en plan om systemet havererar",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för tävlingsadministratör (2024-02-28)",
+        "srcRef": "soft/checklista-ta",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -3,
+        "text": "Ladda in anmälda, lotta med seedning och ta fram startlistor",
+        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -3,
+        "text": "Programmera SI-enheterna och synkronisera tiden",
+        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -1,
+        "text": "Bygg datorer och nätverk på tävlingsplatsen med batteribackup",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för tävlingsadministratör (2024-02-28)",
+        "srcRef": "soft/checklista-ta",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "u",
+        "days": 0,
+        "text": "Verifiera stämplingsenheterna: programversion, batteri, tid och funktion",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för tävlingsadministratör (2024-02-28)",
+        "srcRef": "soft/checklista-ta",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "e",
+        "days": 0,
+        "text": "Ta fram tävlingsrapporten i Eventor direkt efter tävlingen",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för tävlingsadministratör (2024-02-28)",
+        "srcRef": "soft/checklista-ta",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "e",
+        "days": 7,
+        "text": "Återställ SI-enheterna och lämna tillbaka lånade enheter",
+        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "assumption": true
+      }
+    ],
+    "kom": [
+      {
+        "ph": "f",
+        "days": -180,
+        "text": "Ta tidig kontakt med kommun, destination och lokala partners",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för marknads-, kommunikations- och medieansvarig (2024-02-28)",
+        "srcRef": "soft/checklista-kom",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -90,
+        "text": "Gör tävlingssidan och inbjudan lockande med kartprov och bilder",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för marknads-, kommunikations- och medieansvarig (2024-02-28)",
+        "srcRef": "soft/checklista-kom",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -60,
+        "text": "Ta fram plan för kommunikation med deltagarna: kanaler och svarstider",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för marknads-, kommunikations- och medieansvarig (2024-02-28)",
+        "srcRef": "soft/checklista-kom",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -30,
+        "text": "Informera allmänheten i området om tävlingen, till exempel med skyltar",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för marknads-, kommunikations- och medieansvarig (2024-02-28)",
+        "srcRef": "soft/checklista-kom",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -14,
+        "text": "Bjud in lokala medier, partners och gäster",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för marknads-, kommunikations- och medieansvarig (2024-02-28)",
+        "srcRef": "soft/checklista-kom",
+        "srcVersion": "2024-02-28",
+        "assumption": true
+      },
+      {
+        "ph": "e",
+        "days": 1,
+        "text": "Skicka resultat och nyheter till lokala medier",
+        "src": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+        "srcName": "SOFT: Checklista för marknads-, kommunikations- och medieansvarig (2024-02-28)",
+        "srcRef": "soft/checklista-kom",
+        "srcVersion": "2024-02-28",
         "assumption": true
       }
     ]

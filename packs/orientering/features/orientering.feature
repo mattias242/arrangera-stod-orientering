@@ -33,3 +33,21 @@ Egenskap: Paket för orientering
     Givet en tävling som administreras i MeOS
     Så finns en uppgift att lägga upp tävlingen i MeOS
     Och ingen uppgift om OLA
+
+  Scenario: Tävlingsadministrationen är en egen roll
+    Så finns rollen tävlingsadministration i orienteringspaketet
+    Och uppgiften att lägga upp tävlingen i MeOS ligger hos tävlingsadministrationen
+
+  Scenario: SOFT:s fyra checklistor är källor till uppgifterna
+    Så finns uppgifter från checklistorna för tävlingsledare, banläggare, tävlingsadministratör och kommunikation
+
+  Scenario: Kommunikationsansvarig föreslås inte vid närtävling
+    Givet en närtävling i orientering
+    Så föreslås inte marknads- och kommunikationsansvarig
+    Men vid en distriktstävling föreslås marknads- och kommunikationsansvarig
+
+  Scenario: Klubbens egna guider kan vara källa utan adress
+    Så har uppgifter från Snättringe SK:s guider källan utskriven men ingen länk
+
+  Scenario: Kontrollmarkeringar hängs ut i god tid före en vårtävling
+    Så har banläggaren en uppgift att hänga ut kontrollmarkeringar minst tre månader före

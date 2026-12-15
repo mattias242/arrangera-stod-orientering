@@ -31,7 +31,7 @@ test("Växlingsansvarig finns bara vid stafett", () => {
 test("Varje uppgift har en källa och märks som antagande", () => {
   for (const [role, list] of Object.entries(pack.tasks)) {
     list.forEach((t, i) => {
-      assert.ok(t.src, `${role}-${i} saknar källa`);
+      assert.ok(t.src || t.srcName, `${role}-${i} saknar källa`);
       assert.ok(t.req || t.assumption, `${role}-${i} är varken regelkrav eller antagande`);
     });
   }
@@ -52,4 +52,31 @@ test("Uppgifter för tävlingsadministrationen följer valt system", () => {
   const texts = allTasks(pack, ev({ params: { tavlingsadmin: "meos" } })).map(t => t.text);
   assert.ok(texts.some(t => /MeOS/.test(t)));
   assert.ok(!texts.some(t => /OLA/.test(t)));
+});
+
+test("Tävlingsadministrationen är en egen roll", () => {
+  assert.ok(pack.roles.some(r => r.id === "ta"));
+  const meos = allTasks(pack, ev({ params: { tavlingsadmin: "meos" } })).filter(t => /MeOS/.test(t.text));
+  assert.ok(meos.length > 0);
+  assert.ok(meos.every(t => t.role === "ta"), "MeOS-uppgifter ska ligga hos tävlingsadministrationen");
+});
+
+test("SOFT:s fyra checklistor är källor till uppgifterna", () => {
+  const refs = new Set(Object.values(pack.tasks).flat().map(t => t.srcRef));
+  for (const r of ["soft/checklista-tl", "soft/checklista-bl", "soft/checklista-ta", "soft/checklista-kom"]) assert.ok(refs.has(r), `${r} används inte`);
+});
+
+test("Kommunikationsansvarig föreslås inte vid närtävling", () => {
+  assert.ok(!roleIds(ev({ params: { level: "nar" } })).includes("kom"));
+  assert.ok(roleIds(ev()).includes("kom"));
+});
+
+test("Klubbens egna guider kan vara källa utan adress", () => {
+  const klubb = Object.values(pack.tasks).flat().filter(t => /Snättringe/.test(t.srcName || ""));
+  assert.ok(klubb.length > 0);
+  assert.ok(klubb.every(t => !t.src));
+});
+
+test("Kontrollmarkeringar hängs ut i god tid före en vårtävling", () => {
+  assert.ok(allTasks(pack, ev()).some(t => t.role === "bl" && /kontrollmarkering/i.test(t.text) && t.days <= -90));
 });
