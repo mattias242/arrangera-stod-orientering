@@ -8,7 +8,7 @@ Stöd för orienteringsklubbar som arrangerar tävlingar. Varje funktionär ser 
 
 ## Vad appen gör
 
-- **Checklistor per roll:** tävlingsledare, banläggare, bankontrollant, sekretariat, start, mål och tidtagning, resultat och speaker, arena, parkering, servering, sjukvård, markägarkontakt, miljö och vilt samt växling vid stafett. Varje uppgift har ett förfallodatum räknat från tävlingsdagen.
+- **Checklistor per roll:** tävlingsledare, tävlingskontrollant, banläggare, bankontrollant, kartansvarig, tävlingsadministration, sekretariat, start, mål och tidtagning, resultat och speaker, marknad och kommunikation, arena, parkering, servering, sjukvård, markägarkontakt, miljö och vilt samt växling vid stafett. Uppgifterna bygger på SOFT:s fyra checklistor (2024-02-28) och Snättringe SK:s funktionsguider. Varje uppgift har ett förfallodatum räknat från tävlingsdagen.
 - **Rätt roller för rätt tävling:** närtävling, distriktstävling eller nationell tävling, sprint, medel, lång, stafett eller natt, skog eller stad samt antal startande. Bankontrollanten föreslås till exempel inte vid närtävling, och växlingsansvarig finns bara vid stafett.
 - **Klubbens system:** arrangören väljer kartprogram (OCAD, OpenOrienteering Mapper), banläggningsprogram (Condes, Purple Pen, OCAD) och tävlingsadministration (MeOS, OLA). Uppgifterna följer valet.
 - **Beredskap:** totalt, per fas och per roll. Visar det som är försenat och det som förfaller inom 14 dagar.
