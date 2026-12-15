@@ -177,6 +177,17 @@ export function allTasks(pack, ev) {
     .sort((a, b) => (order[a.ph] - order[b.ph]) || ((a.days || 0) - (b.days || 0)));
 }
 
+/** Källorna till uppgifterna, en gång var och sorterade på namn: underlaget för "Läs på". */
+export function readingList(tasks) {
+  const seen = new Map();
+  for (const t of tasks || []) {
+    if (!t.src && !t.srcName) continue;
+    const key = t.src || t.srcName;
+    if (!seen.has(key)) seen.set(key, { name: t.srcName || t.src, url: t.src || null, version: t.srcVersion || null });
+  }
+  return [...seen.values()].sort((x, y) => x.name.localeCompare(y.name, "sv"));
+}
+
 export function taskStatus(check) {
   if (!check) return "open";
   if (check.na) return "na";

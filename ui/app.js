@@ -1,6 +1,6 @@
 // Skalets gränssnitt: bara rendering och händelser. Logiken finns i core/.
 import {
-  PHASES, DEFAULT_AAR_QUESTIONS, word, daysLeft, rolesForKind, activeRoles, tasksForRole, allTasks,
+  PHASES, DEFAULT_AAR_QUESTIONS, word, daysLeft, rolesForKind, activeRoles, tasksForRole, allTasks, readingList,
   taskStatus, readiness, isForMe, unreadCount, tallyAnswers, freezeResult, summarizeAar, orgSuggestions,
   resolveOrg, resolveTo, documentsFor, buildDocument, coerceParams, defaultParams, newId,
 } from "../core/core.js";
@@ -408,7 +408,17 @@ function viewChecklist({ id, ev, pack, data, me: m, roleName }) {
       const list = tasks.filter(t => t.ph === p.id);
       return list.length ? h("section", {}, h("h2", {}, p.name), h("ul", { class: "tasks" }, list.map(item))) : null;
     }),
+    readingSection(tasks),
     h("button", { class: "btn", onclick: () => window.print() }, "Skriv ut"));
+}
+
+function readingSection(tasks) {
+  const list = readingList(tasks);
+  if (!list.length) return null;
+  return h("section", { class: "box" }, h("h2", {}, "Läs på"),
+    h("ul", {}, list.map(s => h("li", {},
+      s.url ? h("a", { href: s.url, target: "_blank", rel: "noopener" }, s.name) : h("span", {}, s.name),
+      s.version ? h("span", { class: "muted" }, ` · ${s.version}`) : null))));
 }
 
 function viewRoles({ id, ev, pack, data, me: m }) {
