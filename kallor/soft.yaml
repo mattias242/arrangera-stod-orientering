@@ -40,6 +40,27 @@ dokument:
     versioner:
       - { version: 2024-02-28, från: 2024-02-28, url: "https://orientering.se/media/g45g5tir/checklista-fo-r-ta-vlingsledare-ta-vlingskontrollant-20240228.docx" }
 
+  - id: checklista-bl
+    titel: Checklista för banläggare/bankontrollant
+    slag: mall
+    sida: https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/
+    versioner:
+      - { version: 2024-02-28, från: 2024-02-28, url: "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/", kontrollerad: 2026-12-15, not: Ingen direktlänk hittades; filen finns på sidan för stöddokument. Kontrollerad mot PDF-utgåvan 2024-02-28. }
+
+  - id: checklista-ta
+    titel: Checklista för tävlingsadministratör
+    slag: mall
+    sida: https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/
+    versioner:
+      - { version: 2024-02-28, från: 2024-02-28, url: "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/", kontrollerad: 2026-12-15, not: Ingen direktlänk hittades; filen finns på sidan för stöddokument. Kontrollerad mot PDF-utgåvan 2024-02-28. }
+
+  - id: checklista-kom
+    titel: Checklista för marknads-, kommunikations- och medieansvarig
+    slag: mall
+    sida: https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/
+    versioner:
+      - { version: 2024-02-28, från: 2024-02-28, url: "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/", kontrollerad: 2026-12-15, not: Ingen direktlänk hittades; filen finns på sidan för stöddokument. Kontrollerad mot PDF-utgåvan 2024-02-28. }
+
   - id: banlaggar-pm
     titel: Banläggar-PM
     slag: stöd

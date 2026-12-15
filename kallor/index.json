@@ -1632,6 +1632,51 @@
           ]
         },
         {
+          "id": "checklista-bl",
+          "title": "Checklista för banläggare/bankontrollant",
+          "kind": "mall",
+          "page": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+          "versions": [
+            {
+              "version": "2024-02-28",
+              "from": "2024-02-28",
+              "url": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+              "checked": "2026-12-15",
+              "note": "Ingen direktlänk hittades; filen finns på sidan för stöddokument. Kontrollerad mot PDF-utgåvan 2024-02-28."
+            }
+          ]
+        },
+        {
+          "id": "checklista-ta",
+          "title": "Checklista för tävlingsadministratör",
+          "kind": "mall",
+          "page": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+          "versions": [
+            {
+              "version": "2024-02-28",
+              "from": "2024-02-28",
+              "url": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+              "checked": "2026-12-15",
+              "note": "Ingen direktlänk hittades; filen finns på sidan för stöddokument. Kontrollerad mot PDF-utgåvan 2024-02-28."
+            }
+          ]
+        },
+        {
+          "id": "checklista-kom",
+          "title": "Checklista för marknads-, kommunikations- och medieansvarig",
+          "kind": "mall",
+          "page": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+          "versions": [
+            {
+              "version": "2024-02-28",
+              "from": "2024-02-28",
+              "url": "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/",
+              "checked": "2026-12-15",
+              "note": "Ingen direktlänk hittades; filen finns på sidan för stöddokument. Kontrollerad mot PDF-utgåvan 2024-02-28."
+            }
+          ]
+        },
+        {
           "id": "banlaggar-pm",
           "title": "Banläggar-PM",
           "kind": "stöd",
