@@ -389,7 +389,8 @@ function viewChecklist({ id, ev, pack, data, me: m, roleName }) {
         h("div", { class: "tags" },
           t.req ? h("span", { class: "tag req" }, "Regelkrav") : null,
           t.assumption ? h("span", { class: "tag" }, "Förslag") : null,
-          t.src ? h("a", { href: t.src, target: "_blank", rel: "noopener" }, `Källa: ${t.srcName || "länk"}`) : null),
+          t.src ? h("a", { href: t.src, target: "_blank", rel: "noopener" }, `Källa: ${t.srcName || "länk"}`)
+            : t.srcName ? h("span", { class: "muted" }, `Källa: ${t.srcName}`) : null),
         c && (c.done || c.na) ? h("p", { class: "muted" }, `${st === "na" ? "Ej aktuell" : "Klar"} · ${c.by || ""} · ${timeStr(c.at)}`) : null,
         c && c.note ? h("p", { class: "note" }, c.note) : null,
         h("details", {}, h("summary", {}, "Anteckning"),
