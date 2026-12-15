@@ -167,3 +167,10 @@ details summary { min-height: 44px; display: flex; align-items: center; cursor: 
   .task { break-inside: avoid; border: 1px solid #ccc; }
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: .8em; color: var(--muted); }
 }
+
+/* Flikar för fas i checklistan */
+.phase-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.phase-tabs .btn { flex: 1 1 0; min-height: 48px; justify-content: center; gap: 6px; }
+.phase-tabs .btn[aria-selected=true] { background: var(--brand); color: var(--on-brand); border-color: var(--brand); }
+.phase-tabs .count { font-size: 13px; font-weight: 700; opacity: .8; }
+@media print { .phase-tabs { display: none; } }

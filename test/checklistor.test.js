@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { tasksForRole, allTasks } from "../core/core.js";
+import { tasksForRole, allTasks, currentPhase } from "../core/core.js";
 import { pack, event } from "./fixtures.js";
 
 test("Uppgifter har stabila id", () => {
@@ -25,4 +25,10 @@ test("Uppgifter sorteras på fas och förfallodatum", () => {
   assert.match(phases, /^f+u+e+$/);
   const f = allTasks(pack, event()).filter(t => t.ph === "f").map(t => t.days);
   assert.deepEqual(f, [...f].sort((a, b) => a - b));
+});
+
+test("Checklistan öppnas i den fas arrangemanget är i", () => {
+  assert.equal(currentPhase("2027-04-10", "2027-04-01"), "f");
+  assert.equal(currentPhase("2027-04-10", "2027-04-10"), "u");
+  assert.equal(currentPhase("2027-04-10", "2027-04-11"), "e");
 });

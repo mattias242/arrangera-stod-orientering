@@ -1,6 +1,6 @@
 // Skalets gränssnitt: bara rendering och händelser. Logiken finns i core/.
 import {
-  PHASES, DEFAULT_AAR_QUESTIONS, word, daysLeft, rolesForKind, activeRoles, tasksForRole, allTasks, readingList,
+  PHASES, DEFAULT_AAR_QUESTIONS, word, daysLeft, rolesForKind, activeRoles, tasksForRole, allTasks, readingList, currentPhase,
   taskStatus, readiness, isForMe, unreadCount, tallyAnswers, freezeResult, summarizeAar, orgSuggestions,
   resolveOrg, resolveTo, documentsFor, buildDocument, coerceParams, defaultParams, newId,
 } from "../core/core.js";
@@ -13,6 +13,7 @@ import { resolveTheme, themeVars, mergeComponents } from "../core/theme.js";
 import * as shellParts from "./components.js";
 
 const LS = window.localStorage;
+const SS = window.sessionStorage;
 const app = document.getElementById("app");
 
 // ---------- Tema och utbytbara delar (ui/config.js) ----------
@@ -376,7 +377,17 @@ function viewChecklist({ id, ev, pack, data, me: m, roleName }) {
     h("option", { value: "all", selected: filter === "all" }, "Alla roller"),
     active.map(r => h("option", { value: r.id, selected: filter === r.id }, r.name)));
   const roleIds = filter === "mine" ? m.roles : filter === "all" ? active.map(r => r.id) : [filter];
-  const tasks = allTasks(pack, ev).filter(t => roleIds.includes(t.role));
+  const phaseKey = `arrangera.fas.${id}`;
+  const phase = SS.getItem(phaseKey) || currentPhase(ev.date, todayIso());
+  const roleTasks = allTasks(pack, ev).filter(t => roleIds.includes(t.role));
+  const tasks = phase === "all" ? roleTasks : roleTasks.filter(t => t.ph === phase);
+  const left = t => !(data.checks[t.id] && (data.checks[t.id].done || data.checks[t.id].na));
+  const phaseTabs = h("div", { class: "phase-tabs", role: "tablist", "aria-label": "Fas" },
+    [...PHASES, { id: "all", name: "Alla" }].map(p => {
+      const n = (p.id === "all" ? roleTasks : roleTasks.filter(t => t.ph === p.id)).filter(left).length;
+      return h("button", { role: "tab", class: "btn", "aria-selected": String(phase === p.id),
+        onclick: () => { SS.setItem(phaseKey, p.id); render(); } }, p.name, n ? h("span", { class: "count" }, String(n)) : null);
+    }));
 
   const item = t => {
     const c = data.checks[t.id];
@@ -403,7 +414,9 @@ function viewChecklist({ id, ev, pack, data, me: m, roleName }) {
 
   return h("div", { class: "stack" },
     field("Visa", pick),
+    phaseTabs,
     filter === "mine" && !m.roles.length ? h("p", { class: "notice" }, "Du har inga roller ännu. Välj dem under ", h("a", { href: `#/e/${id}/roller` }, "Roller"), ".") : null,
+    tasks.length ? null : h("p", { class: "muted" }, "Inga uppgifter i den här fasen."),
     PHASES.map(p => {
       const list = tasks.filter(t => t.ph === p.id);
       return list.length ? h("section", {}, h("h2", {}, p.name), h("ul", { class: "tasks" }, list.map(item))) : null;

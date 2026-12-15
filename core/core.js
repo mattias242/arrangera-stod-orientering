@@ -49,6 +49,13 @@ export function daysLeft(eventDate, today) {
   return Math.round((a - b) / DAY);
 }
 
+/** Fasen arrangemanget är i: före, under (på dagen) eller efter. */
+export function currentPhase(eventDate, today) {
+  const d = daysLeft(eventDate, today);
+  if (d === null) return "f";
+  return d > 0 ? "f" : d === 0 ? "u" : "e";
+}
+
 // ---------- Ordval ----------
 
 export function word(pack, key) {

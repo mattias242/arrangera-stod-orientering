@@ -19,3 +19,9 @@ Egenskap: Checklistor
   Scenario: Uppgifter sorteras på fas och förfallodatum
     Givet alla uppgifter för ett arrangemang
     Så kommer före-uppgifter först, sedan under och sist efter
+
+  Scenario: Checklistan öppnas i den fas arrangemanget är i
+    Givet ett arrangemang den 10 april
+    Så är fasen före den 1 april
+    Och fasen under den 10 april
+    Och fasen efter den 11 april
