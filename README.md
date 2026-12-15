@@ -1,3 +1,33 @@
+# Arrangera orientering
+
+Klubbens eget stöd för att arrangera orienteringstävlingar: checklistor per funktionärsroll före, under och efter tävlingen, beredskapsöversikt, meddelanden på tävlingsdagen, händelselogg, rapporter och AAR. Öppen källkod under MPL 2.0.
+
+Appen är föreningarnas eget verktyg. Den är inte Svenska Orienteringsförbundets och utger sig inte för att vara det. Uppgifterna hänvisar till förbundets gällande dokument via källregistret.
+
+## Förhållande till ramverket
+
+Repot bygger på det sportneutrala ramverket [arrangera-stod-foreningar](https://github.com/mattias242/arrangera-stod-foreningar), som ligger som `upstream`:
+
+```sh
+git remote add upstream https://github.com/mattias242/arrangera-stod-foreningar.git   # en gång
+git fetch upstream && git merge upstream/main                                         # hämta ramverkets nyheter
+```
+
+- **Orienteringsspecifikt** stannar här: `packs/orientering/`, kopplingar till MeOS, OCAD och Eventor samt klubbanpassningar.
+- **Generella förbättringar** (core/, store/, ui/, worker/) görs helst i ramverket och hämtas hit. Görs de här först förs de tillbaka till ramverket i små commits.
+
+## Pilot
+
+Stenungsunds OK:s tävling i april 2027 är första piloten, med papper och app parallellt. Se [docs/PILOT-ORIENTERING-2027.md](docs/PILOT-ORIENTERING-2027.md).
+
+## Arbetssätt
+
+Samma som i ramverket: små steg, Gherkin på svenska, TDD med `node:test` och `npm test` grönt före varje commit. Se [AGENTS.md](AGENTS.md).
+
+---
+
+*Nedan följer ramverkets beskrivning.*
+
 # Arrangera – stöd för föreningens arrangemang
 
 Ett generiskt, sportneutralt skal för ideella föreningar som arrangerar tävlingar, prov, utställningar och andra evenemang med många funktionärer. Varje förening eller idrott blir ett **paket** (konfiguration och innehåll) ovanpå skalet.
