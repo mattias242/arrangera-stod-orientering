@@ -45,21 +45,98 @@ dokument:
     slag: mall
     sida: https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/
     versioner:
-      - { version: 2024-02-28, från: 2024-02-28, url: "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/", kontrollerad: 2026-12-15, not: Ingen direktlänk hittades; filen finns på sidan för stöddokument. Kontrollerad mot PDF-utgåvan 2024-02-28. }
+      - { version: 2024-02-28, från: 2024-02-28, url: "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/Checklistor/2%20-%20Checklista%20f%C3%B6r%20banl%C3%A4ggare%20%26%20bankontrollant%20-%2020240228.pdf", kontrollerad: 2026-12-15 }
 
   - id: checklista-ta
     titel: Checklista för tävlingsadministratör
     slag: mall
     sida: https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/
     versioner:
-      - { version: 2024-02-28, från: 2024-02-28, url: "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/", kontrollerad: 2026-12-15, not: Ingen direktlänk hittades; filen finns på sidan för stöddokument. Kontrollerad mot PDF-utgåvan 2024-02-28. }
+      - { version: 2024-02-28, från: 2024-02-28, url: "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/Checklistor/4%20-%20Checklista%20f%C3%B6r%20t%C3%A4vlingsadministrat%C3%B6r%20-%2020240228.pdf", kontrollerad: 2026-12-15 }
 
   - id: checklista-kom
     titel: Checklista för marknads-, kommunikations- och medieansvarig
     slag: mall
     sida: https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/
     versioner:
-      - { version: 2024-02-28, från: 2024-02-28, url: "https://www.orientering.se/utova-och-folj/tavla/dokument-stod/stoddokument-filer/", kontrollerad: 2026-12-15, not: Ingen direktlänk hittades; filen finns på sidan för stöddokument. Kontrollerad mot PDF-utgåvan 2024-02-28. }
+      - { version: 2024-02-28, från: 2024-02-28, url: "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/Checklistor/3%20-%20Checklista%20f%C3%B6r%20marknads-%2C%20kommunikations-%20%26%20medieansvarig%20-%2020240228.pdf", kontrollerad: 2026-12-15 }
+
+  - id: sprintregler
+    titel: "Särskilda sprintregler och karttecken"
+    slag: regler
+    sida: "https://orienteringse.sharepoint.com/:f:/s/SOFT-Externt/Ei3uPa6yOPdFvGnSZgnHZp0BrR_FFHlfMJNraTAGTols2Q"
+    versioner:
+      - { version: "2023-06-29", från: 2023-06-29, url: "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/Karta/Kartnormer%20%26%20relaterat/%C3%96vriga%20normrelaterade%20dokument%20%26%20guider/S%C3%A4rskilda%20sprintregler%20och%20karttecken%20-%2020230629.pdf", kontrollerad: 2026-12-15, not: "Nyare än filen med samma namn under Allmänt tävling (2022-06-15)." }
+
+  - id: terrangbeskrivning
+    titel: "Terrängbeskrivning för inbjudan och PM"
+    slag: anvisning
+    sida: "https://orienteringse.sharepoint.com/:f:/s/SOFT-Externt/Ei3uPa6yOPdFvGnSZgnHZp0BrR_FFHlfMJNraTAGTols2Q"
+    versioner:
+      - { version: "2019-02-18", från: 2019-02-18, url: "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/Allm%C3%A4nt%20t%C3%A4vling/Terr%C3%A4ngbeskrivning%20f%C3%B6r%20inbjudan%20och%20PM%20-%2020190218.pdf", kontrollerad: 2026-12-15 }
+
+  - id: klasser-banlangder
+    titel: "Klasser, svårighetsnivåer, banlängder och beräknade segrartider"
+    slag: anvisning
+    sida: "https://orienteringse.sharepoint.com/:f:/s/SOFT-Externt/Ei3uPa6yOPdFvGnSZgnHZp0BrR_FFHlfMJNraTAGTols2Q"
+    versioner:
+      - { version: "2026-07-01", från: 2026-07-01, url: "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/Klasser%2C%20sv%C3%A5righetsniv%C3%A5er%2C%20banl%C3%A4ngder%20%26%20ber%C3%A4knade%20segrartider/Klasser%2C%20sv%C3%A5righetsniv%C3%A5er%2C%20banl%C3%A4ngder%20%26%20ber%C3%A4knade%20segrartider%20-%2020260701.pdf", kontrollerad: 2026-12-15 }
+
+  - id: kontrollbeskrivningar
+    titel: "Kontrollbeskrivningar"
+    slag: anvisning
+    sida: "https://orienteringse.sharepoint.com/:f:/s/SOFT-Externt/Ei3uPa6yOPdFvGnSZgnHZp0BrR_FFHlfMJNraTAGTols2Q"
+    versioner:
+      - { version: "2024-01-12", från: 2024-01-12, url: "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/Banl%C3%A4ggning/Kontrollbeskrivningar%202024%20-%2020240112.pdf", kontrollerad: 2026-12-15 }
+
+  - id: kartnormen-isom
+    titel: "Kartnormen ISOM 2017-2"
+    slag: regler
+    sida: "https://orienteringse.sharepoint.com/:f:/s/SOFT-Externt/Ei3uPa6yOPdFvGnSZgnHZp0BrR_FFHlfMJNraTAGTols2Q"
+    versioner:
+      - { version: "2024-03-01", från: 2024-03-01, url: "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/Karta/Kartnormer%20%26%20relaterat/Kartnormen%20-%20ISOM%202017-2%20(v6)%20-%2020240301.pdf", kontrollerad: 2026-12-15 }
+
+  - id: sprintnormen-issprom
+    titel: "Sprintnormen ISSprOM 2019-2"
+    slag: regler
+    sida: "https://orienteringse.sharepoint.com/:f:/s/SOFT-Externt/Ei3uPa6yOPdFvGnSZgnHZp0BrR_FFHlfMJNraTAGTols2Q"
+    versioner:
+      - { version: "2024-03-01", från: 2024-03-01, url: "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/Karta/Kartnormer%20%26%20relaterat/Sprintnormen%20-%20ISSprOM%202019-2%20(v6)%20-%2020240301.pdf", kontrollerad: 2026-12-15 }
+
+  - id: kartkontroll-skog
+    titel: "Protokoll och guide för kartkontroll av skogskartor"
+    slag: mall
+    sida: "https://orienteringse.sharepoint.com/:f:/s/SOFT-Externt/Ei3uPa6yOPdFvGnSZgnHZp0BrR_FFHlfMJNraTAGTols2Q"
+    versioner:
+      - { version: "2021-02-02", från: 2021-02-02, url: "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/Karta/Kartkontroll/Protokoll%20och%20guide%20f%C3%B6r%20kartkontroll%20av%20skogskartor%20-%2020210202.docx", kontrollerad: 2026-12-15 }
+
+  - id: snattringe-banlaggning
+    titel: "Snättringe SK: Guide för banläggning"
+    slag: handbok
+    sida: "https://orienteringse.sharepoint.com/:f:/s/SOFT-Externt/Ei3uPa6yOPdFvGnSZgnHZp0BrR_FFHlfMJNraTAGTols2Q"
+    versioner:
+      - { version: "odaterad", från: 2024-01-01, url: "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20Banl%C3%A4ggning.docx", kontrollerad: 2026-12-15, not: "Delad av Snättringe SK, inte från SOFT. Filen saknar datum." }
+
+  - id: snattringe-start
+    titel: "Snättringe SK: Guide för start"
+    slag: handbok
+    sida: "https://orienteringse.sharepoint.com/:f:/s/SOFT-Externt/Ei3uPa6yOPdFvGnSZgnHZp0BrR_FFHlfMJNraTAGTols2Q"
+    versioner:
+      - { version: "odaterad", från: 2024-01-01, url: "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20Start.docx", kontrollerad: 2026-12-15, not: "Delad av Snättringe SK, inte från SOFT. Filen saknar datum." }
+
+  - id: snattringe-ta
+    titel: "Snättringe SK: Manual för tävlingsadministration"
+    slag: handbok
+    sida: "https://orienteringse.sharepoint.com/:f:/s/SOFT-Externt/Ei3uPa6yOPdFvGnSZgnHZp0BrR_FFHlfMJNraTAGTols2Q"
+    versioner:
+      - { version: "odaterad", från: 2024-01-01, url: "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20T%C3%A4vlingsadministration.docx", kontrollerad: 2026-12-15, not: "Delad av Snättringe SK, inte från SOFT. Filen saknar datum." }
+
+  - id: snattringe-si
+    titel: "Snättringe SK: Guide för programmering av SI-enheter"
+    slag: handbok
+    sida: "https://orienteringse.sharepoint.com/:f:/s/SOFT-Externt/Ei3uPa6yOPdFvGnSZgnHZp0BrR_FFHlfMJNraTAGTols2Q"
+    versioner:
+      - { version: "odaterad", från: 2024-01-01, url: "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20programmering%20av%20SI%20enheter.docx", kontrollerad: 2026-12-15, not: "Delad av Snättringe SK, inte från SOFT. Filen saknar datum." }
 
   - id: banlaggar-pm
     titel: Banläggar-PM
