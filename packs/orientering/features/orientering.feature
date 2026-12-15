@@ -46,8 +46,13 @@ Egenskap: Paket för orientering
     Så föreslås inte marknads- och kommunikationsansvarig
     Men vid en distriktstävling föreslås marknads- och kommunikationsansvarig
 
-  Scenario: Klubbens egna guider kan vara källa utan adress
-    Så har uppgifter från Snättringe SK:s guider källan utskriven men ingen länk
+  Scenario: Snättringe SK:s guider länkas till SOFT:s filarea
+    Så har uppgifter från Snättringe SK:s guider en länk till guiden hos SOFT
+
+  Scenario: Banläggaren får sprintreglerna att läsa vid sprint
+    Givet en sprinttävling i orientering
+    Så finns de särskilda sprintreglerna i banläggarens läslista
+    Men inte vid en medeldistans
 
   Scenario: Kontrollmarkeringar hängs ut i god tid före en vårtävling
     Så har banläggaren en uppgift att hänga ut kontrollmarkeringar minst tre månader före

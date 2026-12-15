@@ -564,6 +564,26 @@ export default {
         "srcRef": "soft/checklista-tl",
         "srcVersion": "2024-02-28",
         "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -330,
+        "text": "Läs regelverket för OL och vad som ändrats i senaste utgåvan",
+        "src": "https://orienteringse.sharepoint.com/:f:/s/SOFT-Externt/IgDVcVtpGHawQKq7jrEaIpgrAUGsLUqcVtQ7Vo7iO1thy6E",
+        "srcName": "SOFT: Tävlingsregler och anvisningar för orienteringslöpning",
+        "srcRef": "soft/regelverket-ol",
+        "srcVersion": "gällande i mappen",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -100,
+        "text": "Skriv terrängbeskrivningen för inbjudan och PM enligt SOFT:s anvisning",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/Allm%C3%A4nt%20t%C3%A4vling/Terr%C3%A4ngbeskrivning%20f%C3%B6r%20inbjudan%20och%20PM%20-%2020190218.pdf",
+        "srcName": "SOFT: Terrängbeskrivning för inbjudan och PM (2019-02-18)",
+        "srcRef": "soft/terrangbeskrivning",
+        "srcVersion": "2019-02-18",
+        "assumption": true
       }
     ],
     "btl": [
@@ -694,35 +714,50 @@ export default {
         "ph": "f",
         "days": -180,
         "text": "Ta fram banstråk och typbanor, med frizoner för vilt och utan mötande banstråk",
-        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20Banl%C3%A4ggning.docx",
+        "srcName": "SOFT: Guide för banläggning (delad av Snättringe SK)",
+        "srcRef": "soft/snattringe-banlaggning",
+        "srcVersion": "odaterad",
         "assumption": true
       },
       {
         "ph": "f",
         "days": -120,
         "text": "Gör klart samtliga banor i banläggningsprogrammet och lämna banfilen till bankontrollanten",
-        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20Banl%C3%A4ggning.docx",
+        "srcName": "SOFT: Guide för banläggning (delad av Snättringe SK)",
+        "srcRef": "soft/snattringe-banlaggning",
+        "srcVersion": "odaterad",
         "assumption": true
       },
       {
         "ph": "f",
         "days": -90,
         "text": "Häng ut kontrollmarkeringar och justera banor och kontrollbeskrivningar (vid vårtävling redan på hösten, före snön)",
-        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20Banl%C3%A4ggning.docx",
+        "srcName": "SOFT: Guide för banläggning (delad av Snättringe SK)",
+        "srcRef": "soft/snattringe-banlaggning",
+        "srcVersion": "odaterad",
         "assumption": true
       },
       {
         "ph": "f",
         "days": -60,
         "text": "Lämna startplatser, klass per bana och snitselväg till start",
-        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20Banl%C3%A4ggning.docx",
+        "srcName": "SOFT: Guide för banläggning (delad av Snättringe SK)",
+        "srcRef": "soft/snattringe-banlaggning",
+        "srcVersion": "odaterad",
         "assumption": true
       },
       {
         "ph": "f",
         "days": -45,
         "text": "Lämna antal SI-enheter, kodsiffror och radiokontroller till tävlingsadministrationen",
-        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20Banl%C3%A4ggning.docx",
+        "srcName": "SOFT: Guide för banläggning (delad av Snättringe SK)",
+        "srcRef": "soft/snattringe-banlaggning",
+        "srcVersion": "odaterad",
         "assumption": true
       },
       {
@@ -744,6 +779,37 @@ export default {
         "srcRef": "soft/checklista-bl",
         "srcVersion": "2024-02-28",
         "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -150,
+        "text": "Stäm av klasser, svårighetsnivåer, banlängder och beräknade segrartider",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/Klasser%2C%20sv%C3%A5righetsniv%C3%A5er%2C%20banl%C3%A4ngder%20%26%20ber%C3%A4knade%20segrartider/Klasser%2C%20sv%C3%A5righetsniv%C3%A5er%2C%20banl%C3%A4ngder%20%26%20ber%C3%A4knade%20segrartider%20-%2020260701.pdf",
+        "srcName": "SOFT: Klasser, svårighetsnivåer, banlängder och beräknade segrartider (2026-07-01)",
+        "srcRef": "soft/klasser-banlangder",
+        "srcVersion": "2026-07-01",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -60,
+        "text": "Gör kontrollbeskrivningarna enligt SOFT:s anvisning",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/Banl%C3%A4ggning/Kontrollbeskrivningar%202024%20-%2020240112.pdf",
+        "srcName": "SOFT: Kontrollbeskrivningar (2024-01-12)",
+        "srcRef": "soft/kontrollbeskrivningar",
+        "srcVersion": "2024-01-12",
+        "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -180,
+        "text": "Läs de särskilda sprintreglerna och karttecknen",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/Karta/Kartnormer%20%26%20relaterat/%C3%96vriga%20normrelaterade%20dokument%20%26%20guider/S%C3%A4rskilda%20sprintregler%20och%20karttecken%20-%2020230629.pdf",
+        "srcName": "SOFT: Särskilda sprintregler och karttecken (2023-06-29)",
+        "srcRef": "soft/sprintregler",
+        "srcVersion": "2023-06-29",
+        "assumption": true,
+        "kind": "sprint"
       }
     ],
     "bk": [
@@ -947,28 +1013,40 @@ export default {
         "ph": "f",
         "days": -90,
         "text": "Besök startplatserna och gå snitselvägen till start",
-        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20Start.docx",
+        "srcName": "SOFT: Guide för start (delad av Snättringe SK)",
+        "srcRef": "soft/snattringe-start",
+        "srcVersion": "odaterad",
         "assumption": true
       },
       {
         "ph": "f",
         "days": -45,
         "text": "Beställ enheter för töm, check och start",
-        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20Start.docx",
+        "srcName": "SOFT: Guide för start (delad av Snättringe SK)",
+        "srcRef": "soft/snattringe-start",
+        "srcVersion": "odaterad",
         "assumption": true
       },
       {
         "ph": "f",
         "days": -21,
         "text": "Beställ plastfickor till kartorna",
-        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20Start.docx",
+        "srcName": "SOFT: Guide för start (delad av Snättringe SK)",
+        "srcRef": "soft/snattringe-start",
+        "srcVersion": "odaterad",
         "assumption": true
       },
       {
         "ph": "f",
         "days": -4,
         "text": "Plocka kartor och skriv ut uppföljningskartor",
-        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20Start.docx",
+        "srcName": "SOFT: Guide för start (delad av Snättringe SK)",
+        "srcRef": "soft/snattringe-start",
+        "srcVersion": "odaterad",
         "assumption": true
       }
     ],
@@ -1255,7 +1333,10 @@ export default {
         "ph": "f",
         "days": -365,
         "text": "Ta fram första version av kartan över tävlingsområdet",
-        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20Banl%C3%A4ggning.docx",
+        "srcName": "SOFT: Guide för banläggning (delad av Snättringe SK)",
+        "srcRef": "soft/snattringe-banlaggning",
+        "srcVersion": "odaterad",
         "assumption": true
       },
       {
@@ -1273,8 +1354,50 @@ export default {
         "ph": "f",
         "days": -180,
         "text": "Leverera färdig karta till banläggaren",
-        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20Banl%C3%A4ggning.docx",
+        "srcName": "SOFT: Guide för banläggning (delad av Snättringe SK)",
+        "srcRef": "soft/snattringe-banlaggning",
+        "srcVersion": "odaterad",
         "assumption": true
+      },
+      {
+        "ph": "f",
+        "days": -365,
+        "text": "Rita kartan enligt kartnormen ISOM",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/Karta/Kartnormer%20%26%20relaterat/Kartnormen%20-%20ISOM%202017-2%20(v6)%20-%2020240301.pdf",
+        "srcName": "SOFT: Kartnormen ISOM 2017-2 (2024-03-01)",
+        "srcRef": "soft/kartnormen-isom",
+        "srcVersion": "2024-03-01",
+        "assumption": true,
+        "if": {
+          "param": "arena",
+          "is": "skog"
+        }
+      },
+      {
+        "ph": "f",
+        "days": -365,
+        "text": "Rita kartan enligt sprintnormen ISSprOM",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/Karta/Kartnormer%20%26%20relaterat/Sprintnormen%20-%20ISSprOM%202019-2%20(v6)%20-%2020240301.pdf",
+        "srcName": "SOFT: Sprintnormen ISSprOM 2019-2 (2024-03-01)",
+        "srcRef": "soft/sprintnormen-issprom",
+        "srcVersion": "2024-03-01",
+        "assumption": true,
+        "kind": "sprint"
+      },
+      {
+        "ph": "f",
+        "days": -120,
+        "text": "Gör kartkontroll med SOFT:s protokoll",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/Karta/Kartkontroll/Protokoll%20och%20guide%20f%C3%B6r%20kartkontroll%20av%20skogskartor%20-%2020210202.docx",
+        "srcName": "SOFT: Protokoll och guide för kartkontroll av skogskartor (2021-02-02)",
+        "srcRef": "soft/kartkontroll-skog",
+        "srcVersion": "2021-02-02",
+        "assumption": true,
+        "if": {
+          "param": "arena",
+          "is": "skog"
+        }
       }
     ],
     "ta": [
@@ -1282,14 +1405,20 @@ export default {
         "ph": "f",
         "days": -150,
         "text": "Registrera tävlingens uppgifter i Eventor: klasser, avgifter, arena och funktionärer",
-        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20T%C3%A4vlingsadministration.docx",
+        "srcName": "SOFT: Manual för tävlingsadministration (delad av Snättringe SK)",
+        "srcRef": "soft/snattringe-ta",
+        "srcVersion": "odaterad",
         "assumption": true
       },
       {
         "ph": "f",
         "days": -45,
         "text": "Sammanställ behovet av SI-enheter och boka dem",
-        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20programmering%20av%20SI%20enheter.docx",
+        "srcName": "SOFT: Guide för programmering av SI-enheter (delad av Snättringe SK)",
+        "srcRef": "soft/snattringe-si",
+        "srcVersion": "odaterad",
         "assumption": true
       },
       {
@@ -1340,7 +1469,10 @@ export default {
         "ph": "f",
         "days": -14,
         "text": "Testkör tävlingen i tävlingsprogrammet med testbrickor",
-        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20T%C3%A4vlingsadministration.docx",
+        "srcName": "SOFT: Manual för tävlingsadministration (delad av Snättringe SK)",
+        "srcRef": "soft/snattringe-ta",
+        "srcVersion": "odaterad",
         "assumption": true
       },
       {
@@ -1357,14 +1489,20 @@ export default {
         "ph": "f",
         "days": -3,
         "text": "Ladda in anmälda, lotta med seedning och ta fram startlistor",
-        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20T%C3%A4vlingsadministration.docx",
+        "srcName": "SOFT: Manual för tävlingsadministration (delad av Snättringe SK)",
+        "srcRef": "soft/snattringe-ta",
+        "srcVersion": "odaterad",
         "assumption": true
       },
       {
         "ph": "f",
         "days": -3,
         "text": "Programmera SI-enheterna och synkronisera tiden",
-        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20programmering%20av%20SI%20enheter.docx",
+        "srcName": "SOFT: Guide för programmering av SI-enheter (delad av Snättringe SK)",
+        "srcRef": "soft/snattringe-si",
+        "srcVersion": "odaterad",
         "assumption": true
       },
       {
@@ -1401,7 +1539,10 @@ export default {
         "ph": "e",
         "days": 7,
         "text": "Återställ SI-enheterna och lämna tillbaka lånade enheter",
-        "srcName": "Snättringe SK:s funktionsguider (klubbens interna dokument)",
+        "src": "https://orienteringse.sharepoint.com/sites/SOFT-Externt/Delade%20dokument/Hemsidan/St%C3%B6ddokument%20%26%20filer%20(till%20regelverket)/Gren%201%20-%20OL/%C3%96vrigt%20-%20Delade%20dokument%20fr%C3%A5n%20arrang%C3%B6rer%20(ej%20fr%C3%A5n%20SOFT)/Arrang%C3%B6rsguider%20Sn%C3%A4ttringe%20SK/Guide%20f%C3%B6r%20programmering%20av%20SI%20enheter.docx",
+        "srcName": "SOFT: Guide för programmering av SI-enheter (delad av Snättringe SK)",
+        "srcRef": "soft/snattringe-si",
+        "srcVersion": "odaterad",
         "assumption": true
       }
     ],

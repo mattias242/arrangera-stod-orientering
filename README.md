@@ -8,12 +8,13 @@ Stöd för orienteringsklubbar som arrangerar tävlingar. Varje funktionär ser 
 
 ## Vad appen gör
 
-- **Checklistor per roll:** tävlingsledare, tävlingskontrollant, banläggare, bankontrollant, kartansvarig, tävlingsadministration, sekretariat, start, mål och tidtagning, resultat och speaker, marknad och kommunikation, arena, parkering, servering, sjukvård, markägarkontakt, miljö och vilt samt växling vid stafett. Uppgifterna bygger på SOFT:s fyra checklistor (2024-02-28) och Snättringe SK:s funktionsguider. Varje uppgift har ett förfallodatum räknat från tävlingsdagen.
+- **Checklistor per roll:** tävlingsledare, tävlingskontrollant, banläggare, bankontrollant, kartansvarig, tävlingsadministration, sekretariat, start, mål och tidtagning, resultat och speaker, marknad och kommunikation, arena, parkering, servering, sjukvård, markägarkontakt, miljö och vilt samt växling vid stafett. Uppgifterna bygger på SOFT:s fyra checklistor (2024-02-28) och de funktionsguider som Snättringe SK delar i SOFT:s filarea. Varje uppgift har ett förfallodatum räknat från tävlingsdagen.
 - **Rätt roller för rätt tävling:** närtävling, distriktstävling eller nationell tävling, sprint, medel, lång, stafett eller natt, skog eller stad samt antal startande. Bankontrollanten föreslås till exempel inte vid närtävling, och växlingsansvarig finns bara vid stafett.
 - **Klubbens system:** arrangören väljer kartprogram (OCAD, OpenOrienteering Mapper), banläggningsprogram (Condes, Purple Pen, OCAD) och tävlingsadministration (MeOS, OLA). Uppgifterna följer valet.
 - **Beredskap:** totalt, per fas och per roll. Visar det som är försenat och det som förfaller inom 14 dagar.
 - **Tävlingsdagen:** meddelanden till alla eller till en roll, brådskande meddelanden, Ja/Nej-frågor (till exempel "Är alla löpare i mål?") och snabbknappar för saknad kontroll och skadad löpare.
 - **Efteråt:** händelselogg, utkast till tävlingsledarrapport och tack till markägare, samt AAR (lärdomar) från funktionärerna.
+- **Läs på:** under checklistan finns direktlänkar till SOFT:s regler, anvisningar och guider för de roller som visas, till exempel sprintreglerna för banläggaren vid sprint.
 - **Källor:** varje uppgift visar sin källa. Förbundets dokument hänvisas via ett källregister med den gällande utgåvan. Det som inte är regelkrav märks som klubbens förslag.
 
 Gjord för låg digital vana: inga konton, stora knappar, få steg. Allt går att skriva ut, och papperet följer med som reserv.

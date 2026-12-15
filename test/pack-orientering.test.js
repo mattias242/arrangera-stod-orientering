@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { validatePack, suggestedRoles, allTasks, rolesForKind } from "../core/core.js";
+import { validatePack, suggestedRoles, allTasks, rolesForKind, readingList, tasksForRole } from "../core/core.js";
 import pack from "../packs/orientering/pack.js";
 
 const ev = (over = {}) => ({
@@ -71,10 +71,16 @@ test("Kommunikationsansvarig föreslås inte vid närtävling", () => {
   assert.ok(roleIds(ev()).includes("kom"));
 });
 
-test("Klubbens egna guider kan vara källa utan adress", () => {
+test("Snättringe SK:s guider länkas till SOFT:s filarea", () => {
   const klubb = Object.values(pack.tasks).flat().filter(t => /Snättringe/.test(t.srcName || ""));
   assert.ok(klubb.length > 0);
-  assert.ok(klubb.every(t => !t.src));
+  assert.ok(klubb.every(t => /^https:\/\/orienteringse\.sharepoint\.com\//.test(t.src)));
+});
+
+test("Banläggaren får sprintreglerna att läsa vid sprint", () => {
+  const las = kind => readingList(tasksForRole(pack, ev({ kind }), "bl")).map(s => s.name);
+  assert.ok(las("sprint").some(n => /sprintregler/i.test(n)));
+  assert.ok(!las("medel").some(n => /sprintregler/i.test(n)));
 });
 
 test("Kontrollmarkeringar hängs ut i god tid före en vårtävling", () => {

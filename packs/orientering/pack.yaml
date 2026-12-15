@@ -82,7 +82,17 @@ källor:
   blc: soft/checklista-bl
   tac: soft/checklista-ta
   komc: soft/checklista-kom
-  snsk: { namn: "Snättringe SK:s funktionsguider (klubbens interna dokument)" }
+  snbl: soft/snattringe-banlaggning
+  snstart: soft/snattringe-start
+  snta: soft/snattringe-ta
+  snsi: soft/snattringe-si
+  sprint: soft/sprintregler
+  terrang: soft/terrangbeskrivning
+  klasser: soft/klasser-banlangder
+  kb: soft/kontrollbeskrivningar
+  isom: soft/kartnormen-isom
+  issprom: soft/sprintnormen-issprom
+  kartkontroll: soft/kartkontroll-skog
   meos: { url: "https://www.melin.nu/meos/", namn: "MeOS" }
   eventorguide: { url: "https://eventor.orientering.se/Documents/Guide_Eventor_-_Lagga_till_och_administrera_en_tavling.pdf", namn: "Eventor: lägga till och administrera en tävling" }
 
@@ -145,6 +155,8 @@ uppgifter:
     - { fas: under, dagar: 0, text: Samråd med tävlingskontrollanten innan tävlingen avbryts eller ställs in, källa: tlc }
     - { fas: under, dagar: 0, text: Publicera beslut om regelärenden och protester i Eventor och via speakern, källa: tlc }
     - { fas: efter, dagar: 10, text: Signera tävlingsrapporten i Eventor senast 10 dagar efter tävlingen, källa: tlc }
+    - { fas: före, dagar: -330, text: Läs regelverket för OL och vad som ändrats i senaste utgåvan, källa: regler }
+    - { fas: före, dagar: -100, text: Skriv terrängbeskrivningen för inbjudan och PM enligt SOFT:s anvisning, källa: terrang }
   btl:
     - { fas: före, dagar: -60, text: Gå igenom tävlingsledarens checklista och ta över delar, källa: tl }
     - { fas: under, dagar: 0, text: Vara kontaktperson på arenan när tävlingsledaren är upptagen, källa: tl }
@@ -159,13 +171,16 @@ uppgifter:
     - { fas: före, dagar: -1, text: Tänd och kontrollera reflexer på nattkontroller, källa: bl, typ: natt }
     - { fas: före, dagar: -10, text: Exportera banorna som IOF XML och lämna dem till tävlingsadministrationen, källa: bl }
     - { fas: före, dagar: -300, text: Fastställ kartutsnitt och kartskalor och boka utskrifts- eller tryckmetod, källa: blc }
-    - { fas: före, dagar: -180, text: "Ta fram banstråk och typbanor, med frizoner för vilt och utan mötande banstråk", källa: snsk }
-    - { fas: före, dagar: -120, text: Gör klart samtliga banor i banläggningsprogrammet och lämna banfilen till bankontrollanten, källa: snsk }
-    - { fas: före, dagar: -90, text: "Häng ut kontrollmarkeringar och justera banor och kontrollbeskrivningar (vid vårtävling redan på hösten, före snön)", källa: snsk }
-    - { fas: före, dagar: -60, text: "Lämna startplatser, klass per bana och snitselväg till start", källa: snsk }
-    - { fas: före, dagar: -45, text: "Lämna antal SI-enheter, kodsiffror och radiokontroller till tävlingsadministrationen", källa: snsk }
+    - { fas: före, dagar: -180, text: "Ta fram banstråk och typbanor, med frizoner för vilt och utan mötande banstråk", källa: snbl }
+    - { fas: före, dagar: -120, text: Gör klart samtliga banor i banläggningsprogrammet och lämna banfilen till bankontrollanten, källa: snbl }
+    - { fas: före, dagar: -90, text: "Häng ut kontrollmarkeringar och justera banor och kontrollbeskrivningar (vid vårtävling redan på hösten, före snön)", källa: snbl }
+    - { fas: före, dagar: -60, text: "Lämna startplatser, klass per bana och snitselväg till start", källa: snbl }
+    - { fas: före, dagar: -45, text: "Lämna antal SI-enheter, kodsiffror och radiokontroller till tävlingsadministrationen", källa: snbl }
     - { fas: före, dagar: -30, text: Markera förbudsområden i terrängen och på kartan, källa: blc }
     - { fas: före, dagar: -7, text: Provlöp banorna under så tävlingslika förhållanden som möjligt, källa: blc }
+    - { fas: före, dagar: -150, text: "Stäm av klasser, svårighetsnivåer, banlängder och beräknade segrartider", källa: klasser }
+    - { fas: före, dagar: -60, text: Gör kontrollbeskrivningarna enligt SOFT:s anvisning, källa: kb }
+    - { fas: före, dagar: -180, text: Läs de särskilda sprintreglerna och karttecknen, källa: sprint, typ: sprint }
   bk:
     - { fas: före, dagar: -90, text: Granska banskisserna, källa: bk }
     - { fas: före, dagar: -14, text: Kontrollera kontrollpunkterna i terrängen, källa: bk }
@@ -189,10 +204,10 @@ uppgifter:
     - { fas: före, dagar: -3, text: Skriv ut startlistor, källa: anv }
     - { fas: under, dagar: 0, text: Bygg startfållan och synka startklockan, källa: anv }
     - { fas: under, dagar: 0, text: Rapportera ej startande till mål och sekretariat, källa: anv }
-    - { fas: före, dagar: -90, text: Besök startplatserna och gå snitselvägen till start, källa: snsk }
-    - { fas: före, dagar: -45, text: "Beställ enheter för töm, check och start", källa: snsk }
-    - { fas: före, dagar: -21, text: Beställ plastfickor till kartorna, källa: snsk }
-    - { fas: före, dagar: -4, text: Plocka kartor och skriv ut uppföljningskartor, källa: snsk }
+    - { fas: före, dagar: -90, text: Besök startplatserna och gå snitselvägen till start, källa: snstart }
+    - { fas: före, dagar: -45, text: "Beställ enheter för töm, check och start", källa: snstart }
+    - { fas: före, dagar: -21, text: Beställ plastfickor till kartorna, källa: snstart }
+    - { fas: före, dagar: -4, text: Plocka kartor och skriv ut uppföljningskartor, källa: snstart }
   mal:
     - { fas: före, dagar: -7, text: Testa stämplingsutrustning och utläsning, källa: anv }
     - { fas: under, dagar: 0, text: Läs ut brickor och kontrollera felstämplingar, källa: anv }
@@ -228,24 +243,27 @@ uppgifter:
     - { fas: före, dagar: -14, text: Planera växlingsfållan, källa: anv }
     - { fas: under, dagar: 0, text: Bemanna växlingen och kontrollera lagens växlingar, källa: anv }
   kart:
-    - { fas: före, dagar: -365, text: Ta fram första version av kartan över tävlingsområdet, källa: snsk }
+    - { fas: före, dagar: -365, text: Ta fram första version av kartan över tävlingsområdet, källa: snbl }
     - { fas: före, dagar: -300, text: Hämta kommunens primärkarta som underlag för sprintkartan, källa: blc, typ: sprint }
-    - { fas: före, dagar: -180, text: Leverera färdig karta till banläggaren, källa: snsk }
+    - { fas: före, dagar: -180, text: Leverera färdig karta till banläggaren, källa: snbl }
+    - { fas: före, dagar: -365, text: Rita kartan enligt kartnormen ISOM, källa: isom, villkor: { parameter: arena, är: skog } }
+    - { fas: före, dagar: -365, text: Rita kartan enligt sprintnormen ISSprOM, källa: issprom, typ: sprint }
+    - { fas: före, dagar: -120, text: Gör kartkontroll med SOFT:s protokoll, källa: kartkontroll, villkor: { parameter: arena, är: skog } }
   ta:
-    - { fas: före, dagar: -150, text: "Registrera tävlingens uppgifter i Eventor: klasser, avgifter, arena och funktionärer", källa: snsk }
-    - { fas: före, dagar: -45, text: Sammanställ behovet av SI-enheter och boka dem, källa: snsk }
+    - { fas: före, dagar: -150, text: "Registrera tävlingens uppgifter i Eventor: klasser, avgifter, arena och funktionärer", källa: snta }
+    - { fas: före, dagar: -45, text: Sammanställ behovet av SI-enheter och boka dem, källa: snsi }
     - { fas: före, dagar: -30, text: "Planera startdjup, lottning, efteranmälda och klasser per bana med banläggaren", källa: tac }
     - { fas: före, dagar: -30, text: Slå på livebevakning och liveresultat i Eventor, källa: tac }
     - { fas: före, dagar: -14, text: "Lägg upp tävlingen i MeOS: importera anmälningar från Eventor och banor från banläggningsprogrammet", källa: meos, villkor: { parameter: tavlingsadmin, är: meos } }
     - { fas: före, dagar: -14, text: "Lägg upp tävlingen i OLA: importera anmälningar från Eventor och banor från banläggningsprogrammet", källa: eventorguide, villkor: { parameter: tavlingsadmin, är: ola } }
-    - { fas: före, dagar: -14, text: Testkör tävlingen i tävlingsprogrammet med testbrickor, källa: snsk }
+    - { fas: före, dagar: -14, text: Testkör tävlingen i tävlingsprogrammet med testbrickor, källa: snta }
     - { fas: före, dagar: -14, text: Säkerställ backup av tävlingsdatabasen och en plan om systemet havererar, källa: tac }
-    - { fas: före, dagar: -3, text: "Ladda in anmälda, lotta med seedning och ta fram startlistor", källa: snsk }
-    - { fas: före, dagar: -3, text: Programmera SI-enheterna och synkronisera tiden, källa: snsk }
+    - { fas: före, dagar: -3, text: "Ladda in anmälda, lotta med seedning och ta fram startlistor", källa: snta }
+    - { fas: före, dagar: -3, text: Programmera SI-enheterna och synkronisera tiden, källa: snsi }
     - { fas: före, dagar: -1, text: Bygg datorer och nätverk på tävlingsplatsen med batteribackup, källa: tac }
     - { fas: under, dagar: 0, text: "Verifiera stämplingsenheterna: programversion, batteri, tid och funktion", källa: tac }
     - { fas: efter, dagar: 0, text: Ta fram tävlingsrapporten i Eventor direkt efter tävlingen, källa: tac }
-    - { fas: efter, dagar: 7, text: Återställ SI-enheterna och lämna tillbaka lånade enheter, källa: snsk }
+    - { fas: efter, dagar: 7, text: Återställ SI-enheterna och lämna tillbaka lånade enheter, källa: snsi }
   kom:
     - { fas: före, dagar: -180, text: "Ta tidig kontakt med kommun, destination och lokala partners", källa: komc }
     - { fas: före, dagar: -90, text: Gör tävlingssidan och inbjudan lockande med kartprov och bilder, källa: komc }
